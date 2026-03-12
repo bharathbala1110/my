@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Chlm</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.cake{
+    font-size:100px;
+    animation:bounce 1.5s infinite;
+}
+
+h1{
+    font-size:60px;
+    margin-top:10px;
+    animation:glow 2s infinite alternate;
+}
+
+h2{
+    font-size:35px;
+    margin-top:5px;
+}
+
+p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#ff4d6d;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ffe6ec;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff,0 0 20px #ff4da6;
+    }
+    to{
+        text-shadow:0 0 20px #fff,0 0 40px #ff0080;
+    }
+}
+
+@keyframes bounce{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0);}
+}
+
+/* Mobile Responsive */
+@media(max-width:600px){
+    .cake{
+        font-size:70px;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    p{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="cake">🎂</div>
+    <h1>Happy Birthday</h1>
+    <h2>Chlm 🎉</h2>
+    <p>Wishing you happiness, success and lots of joy!</p>
+
+    <button onclick="document.getElementById('song').play()">
+        ▶ Play Birthday Song
+    </button>
+</div>
+
+<audio id="song" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
